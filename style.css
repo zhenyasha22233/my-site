@@ -1,7 +1,12 @@
 * {
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
-
+.main_page {
+background-color: azure;
+}
+.bydyzh_page {
+background-color: azure;
+}
 
 .regular-text {
     font-weight: normal;
