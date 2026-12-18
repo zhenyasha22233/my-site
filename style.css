@@ -98,3 +98,6 @@ font-size: 20px;
     background: linear-gradient(to right, transparent, #c9b8a3, transparent);
   }
 }
+a { color: #8a6a4a; }
+a:visited { color: #6b5238; }
+a:hover { color: #5a4a3a; }
